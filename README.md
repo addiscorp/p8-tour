@@ -10,7 +10,7 @@ WordPress is already mounted at `/wordpress`, so `require '/wordpress/wp-load.ph
 
 Worker name: `p8-tour`
 
-Attach `p8-tour.addis.gg` in the Cloudflare dashboard. The domain is not in wrangler config.
+Attach `p8-tour.addisresearch.com` in the Cloudflare dashboard. The domain is not in wrangler config.
 
 Workers Builds, from the repository root, production branch `main`:
 
